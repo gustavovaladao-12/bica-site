@@ -193,3 +193,8 @@ a.cartao:hover { border-color: var(--bica-acao); color: var(--bica-texto); }
   .botoes .botao, .botoes .botao-claro { flex: 1 1 100%; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Página de texto corrido (Política de Privacidade) */
+.documento { display: grid; gap: 34px; max-width: 68ch; }
+.documento section { display: grid; gap: 12px; }
+.documento h2 { font-size: 22px; }
