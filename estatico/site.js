@@ -3,12 +3,30 @@
   var raiz = document.documentElement;
 
   function rotuloTema() {
-    var b = document.querySelector("[data-botao-tema]");
-    if (!b) return;
     var escuro = raiz.getAttribute("data-tema") === "escuro";
-    b.textContent = escuro ? "Tema claro" : "Tema escuro";
-    b.setAttribute("aria-pressed", escuro ? "true" : "false");
+    document.querySelectorAll("[data-botao-tema]").forEach(function (b) {
+      b.textContent = escuro ? "Tema claro" : "Tema escuro";
+      b.setAttribute("aria-pressed", escuro ? "true" : "false");
+    });
   }
+
+  // Menu do celular: o botão "Menu" abre e fecha a lista de páginas.
+  var menu = document.getElementById("menu");
+  var botaoMenu = document.querySelector("[data-botao-menu]");
+  function abrirMenu(aberto) {
+    if (!menu || !botaoMenu) return;
+    menu.classList.toggle("aberto", aberto);
+    botaoMenu.setAttribute("aria-expanded", aberto ? "true" : "false");
+    botaoMenu.textContent = aberto ? "Fechar" : "Menu";
+  }
+  document.addEventListener("click", function (e) {
+    if (e.target.closest("[data-botao-menu]")) { abrirMenu(!menu.classList.contains("aberto")); return; }
+    if (menu && menu.classList.contains("aberto") && e.target.closest("#menu a")) abrirMenu(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menu && menu.classList.contains("aberto")) { abrirMenu(false); botaoMenu.focus(); }
+  });
+
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-botao-tema]");
     if (!b) return;
