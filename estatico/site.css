@@ -1,4 +1,4 @@
-/* Site da Bica. Cores, letras e medidas vêm de bica-tokens.css (guia: bica/MARCA_BICA.md).
+/* Site do Bica. Cores, letras e medidas vêm de bica-tokens.css (guia: bica/MARCA_BICA.md).
    Nunca escrever código de cor aqui: usar as variáveis. Sem degradê, sem sombra forte. */
 
 @font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 200 800; font-display: swap;

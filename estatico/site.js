@@ -1,4 +1,4 @@
-// Site da Bica: botão de tema e formulário de contato. Sem biblioteca.
+// Site do Bica: botão de tema e formulário de contato. Sem biblioteca.
 (function () {
   var raiz = document.documentElement;
 
@@ -43,7 +43,7 @@
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var d = new FormData(form);
-      var linhas = ["Olá! Quero uma demonstração da Bica.",
+      var linhas = ["Olá! Quero uma demonstração do Bica.",
         "Nome: " + (d.get("nome") || ""),
         "Loja: " + (d.get("loja") || ""),
         "Cidade: " + (d.get("cidade") || ""),

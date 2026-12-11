@@ -1,5 +1,5 @@
 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-<!-- Escala de trabalho (calendário com relógio): desenhado na Bica no estilo do conjunto Fluent. -->
+<!-- Escala de trabalho (calendário com relógio): desenhado no Bica no estilo do conjunto Fluent. -->
 <rect x="3" y="5" width="22" height="22" rx="3" fill="#F4F4F4"/>
 <path d="M3 8C3 6.34 4.34 5 6 5H22C23.66 5 25 6.34 25 8V11H3V8Z" fill="#F8312F"/>
 <rect x="7" y="3" width="2.4" height="5" rx="1.2" fill="#9B9B9B"/>

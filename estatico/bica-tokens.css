@@ -53,7 +53,7 @@
 }
 @media (max-width: 860px), (pointer: coarse) { :root { --bica-toque-min: 44px; } }
 
-/* Tema escuro (padrão): fundo preto neutro, avisos vivos, verde-luz da Bica na ação. */
+/* Tema escuro (padrão): fundo preto neutro, avisos vivos, verde-luz do Bica na ação. */
 :root[data-tema="escuro"] {
   color-scheme: dark;
   --bica-fundo: #0c0d10;
